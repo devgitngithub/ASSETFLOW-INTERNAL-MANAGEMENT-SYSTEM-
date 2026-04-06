@@ -1,0 +1,116 @@
+{
+  "assets": [
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d001",
+      "asset_name": "Dell Latitude 5520",
+      "category": "Electronics",
+      "serial_number": "SN-LAP-001",
+      "status": "Allocated",
+      "assigned_to": "Rahul Sharma",
+      "createdAt": "2024-01-10T09:00:00.000Z",
+      "updatedAt": "2024-01-12T10:30:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d002",
+      "asset_name": "HP EliteBook 840",
+      "category": "Electronics",
+      "serial_number": "SN-LAP-002",
+      "status": "Available",
+      "assigned_to": null,
+      "createdAt": "2024-01-10T09:05:00.000Z",
+      "updatedAt": "2024-01-10T09:05:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d003",
+      "asset_name": "LG UltraWide Monitor 34\"",
+      "category": "Electronics",
+      "serial_number": "SN-MON-001",
+      "status": "Allocated",
+      "assigned_to": "Priya Mehta",
+      "createdAt": "2024-01-10T09:10:00.000Z",
+      "updatedAt": "2024-01-11T14:00:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d004",
+      "asset_name": "Dell 27\" Monitor",
+      "category": "Electronics",
+      "serial_number": "SN-MON-002",
+      "status": "Available",
+      "assigned_to": null,
+      "createdAt": "2024-01-10T09:15:00.000Z",
+      "updatedAt": "2024-01-10T09:15:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d005",
+      "asset_name": "Ergonomic Office Chair",
+      "category": "Furniture",
+      "serial_number": "SN-CHR-001",
+      "status": "Available",
+      "assigned_to": null,
+      "createdAt": "2024-01-10T09:20:00.000Z",
+      "updatedAt": "2024-01-10T09:20:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d006",
+      "asset_name": "Standing Desk",
+      "category": "Furniture",
+      "serial_number": "SN-DSK-001",
+      "status": "Allocated",
+      "assigned_to": "Aditya Kumar",
+      "createdAt": "2024-01-10T09:25:00.000Z",
+      "updatedAt": "2024-01-13T11:00:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d007",
+      "asset_name": "MacBook Pro 14\"",
+      "category": "Electronics",
+      "serial_number": "SN-LAP-003",
+      "status": "Damaged",
+      "assigned_to": null,
+      "createdAt": "2024-01-10T09:30:00.000Z",
+      "updatedAt": "2024-01-14T16:00:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9d008",
+      "asset_name": "Conference Room Chair",
+      "category": "Furniture",
+      "serial_number": "SN-CHR-002",
+      "status": "Available",
+      "assigned_to": null,
+      "createdAt": "2024-01-10T09:35:00.000Z",
+      "updatedAt": "2024-01-10T09:35:00.000Z"
+    }
+  ],
+  "allocationhistories": [
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9e001",
+      "asset_id": "65a1b2c3d4e5f6a7b8c9d001",
+      "asset_name": "Dell Latitude 5520",
+      "serial_number": "SN-LAP-001",
+      "employee_name": "Rahul Sharma",
+      "action": "Allocated",
+      "action_date": "2024-01-12T10:30:00.000Z",
+      "createdAt": "2024-01-12T10:30:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9e002",
+      "asset_id": "65a1b2c3d4e5f6a7b8c9d003",
+      "asset_name": "LG UltraWide Monitor 34\"",
+      "serial_number": "SN-MON-001",
+      "employee_name": "Priya Mehta",
+      "action": "Allocated",
+      "action_date": "2024-01-11T14:00:00.000Z",
+      "createdAt": "2024-01-11T14:00:00.000Z"
+    },
+    {
+      "_id": "65a1b2c3d4e5f6a7b8c9e003",
+      "asset_id": "65a1b2c3d4e5f6a7b8c9d006",
+      "asset_name": "Standing Desk",
+      "serial_number": "SN-DSK-001",
+      "employee_name": "Aditya Kumar",
+      "action": "Allocated",
+      "action_date": "2024-01-13T11:00:00.000Z",
+      "createdAt": "2024-01-13T11:00:00.000Z"
+    }
+  ]
+}
